@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="order-page">
+
+    <div class="order-container">
+
+        <h1>Complete Your <span>Order</span></h1>
+
+        <form id="orderForm">
+
+            <div class="form-group">
+                <label>Full Name</label>
+
+                <input type="text"
+                       id="name"
+                       placeholder="Enter Your Full Name">
+            </div>
+
+            <div class="form-group">
+                <label>Mobile Number</label>
+
+                <input type="tel"
+                       id="mobile"
+                       placeholder="Enter Mobile Number">
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+
+                <input type="email"
+                       id="email"
+                       placeholder="Enter Email Address">
+            </div>
+
+            <div class="form-group">
+                <label>Delivery Address</label>
+
+                <textarea id="address"
+                          placeholder="Enter Delivery Address"></textarea>
+            </div>
+
+          <button type="button"
+        class="submit-btn"
+        onclick="validateForm()">
+
+    Place Order
+
+</button>
+        </form>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

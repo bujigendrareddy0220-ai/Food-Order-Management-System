@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+
+    <link rel="stylesheet"
+        href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <i class="fas fa-utensils"></i>food
+    </a>
+
+    <div id="menu-bar" class="fas fa-bars"></div>
+
+    <nav class="navbar">
+        
+        <a href="index.html">Home</a>
+        <a href="speciality.html">Special</a>
+        <a href="popular.html">Popular</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="review.html">Reviews</a>
+        <a href="cart.html" class="active">Cart</a>
+        <a href="contactus.html">contact</a>
+        
+    </nav>
+</header>
+
+<section class="cart">
+
+    <h1 class="heading"> your <span>cart</span> </h1>
+
+    <div id="cart-items"></div>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+   <div class="cart-buttons">
+
+    <button onclick="clearCart()" class="btn">
+        Clear Cart
+    </button>
+
+    <a href="order.html" class="btn">
+        Order Now
+    </a>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

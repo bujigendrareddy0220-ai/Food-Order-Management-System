@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+
+    <link rel="stylesheet"
+        href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <i class="fas fa-utensils"></i>food
+    </a>
+
+    <div id="menu-bar" class="fas fa-bars"></div>
+
+    <nav class="navbar">
+       
+        <a href="index.html">Home</a>
+        <a href="speciality.html">Special</a>
+        <a href="popular.html">Popular</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="review.html">Reviews</a>
+        <a href="cart.html">Cart</a>
+        <a href="contactus.html">contact</a>
+        
+    </nav>
+</header>
+ <section class="gallery" id="gallery">
+
+        <h1 class="heading">our food <span>gallery</span></h1>
+
+        <div class="box-container">
+
+            <div class="box">
+                <img src="images/g-1.jpg" alt="">
+                <div class="content">
+                    <h3>Tasty Burger</h3>
+                    <p>Absolutely delicious! The Tasty Burger was juicy and flavorful, easily the best burger I've had in a long time.</p>
+                    <button onclick="addToCart('tasty burger',150)" class="btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-3.jpg" alt="">
+                <div class="content">
+                    <h3>tasty food</h3>
+                    <p>Breakfast here is amazing! The pancakes were fluffy, and the omelet was packed with fresh ingredients. A great way to start the day!</p>
+                    <button onclick="addToCart('tasty food',250)" class="btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-4.jpg" alt="">
+                <div class="content">
+                    <h3>TastyBites</h3>
+                    <p>The cupcakes from TastyBites are absolutely delightful! They're moist flavorful and beautifully decorated. Each bite is a little piece of heaven."</p>
+                    <button onclick="addToCart('TastyBites',300)" class="btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-5.jpg" alt="">
+                <div class="content">
+                    <h3>Tasty Sweets</h3>
+                    <p>The Tasty Sweets are simply divine. Every bite of the cake was moist and delicious. A real treat!"</p>
+                    <button onclick="addToCart('Tasty Sweets',350)" class="btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/p-5.jpg" alt="">
+                <div class="content">
+                    <h3>Cold Drinks</h3>
+                    <p>The Cold Drinks are so refreshing and full of flavor. They were the perfect complement to my meal.</p>
+                    <button onclick="addToCart('Cold Drinks',200)" class="btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-8.jpg" alt="">
+                <div class="content">
+                    <h3>Tasty chocolate</h3>
+                    <p>Tasty chocolate from TastyBites are simply delicious! They never fail to satisfy my sweet cravings. Perfect for sharing with friends</p>
+                    <button onclick="addToCart('Tasty chocolate',100)" class="btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/p-6.jpg" alt="">
+                <div class="content">
+                    <h3>tasty Cold Ice Cream</h3>
+                    <p> Cold Ice Cream from TastyBites is a real treat! Creamy, smooth, and oh-so-satisfying. Whether you're cooling off on a hot day or just need a sweet pick-me-up, their ice cream hits the spot every time. Definitely a must-try!</p>
+                    <button onclick="addToCart('tasty Cold Ice Cream',150)" class="btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        </section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

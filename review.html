@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews</title>
+
+    <link rel="stylesheet"
+        href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <i class="fas fa-utensils"></i>food
+    </a>
+
+    <div id="menu-bar" class="fas fa-bars"></div>
+
+    <nav class="navbar">
+       
+        <a href="index.html">Home</a>
+        <a href="speciality.html">Special</a>
+        <a href="popular.html">Popular</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="review.html" class="active">Reviews</a>
+        <a href="cart.html">Cart</a>
+        <a href="contactus.html">contact</a>
+        
+    </nav>
+</header>
+<section class="review" id="review">
+
+        <h1 class="heading">our customers <span>reviews</span></h1>
+
+        <div class="box-container">
+
+            <div class="box">
+                <img src="images/pic1.png" alt="">
+                <h3>Priya Patel</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <p>The Tasty Sweets are simply divine. Every bite of the cake was moist and delicious. A real treat!"</p>
+
+            </div>
+            <div class="box">
+                <img src="images/pic2.webp" alt="">
+                <h3>Rahul Gupta</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <p>TastyBites breakfast is truly satisfying! They always hit the spot for me.</p>
+
+            </div>
+            <div class="box">
+                <img src="images/pic3.jpg" alt="">
+                <h3>meera pandi</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <p> It's the ultimate comfort food to start your day with. Highly recommend!</p>
+
+            </div>
+        </div>
+    </section>
+     <section class="website-rating">
+
+    <h1 class="heading">
+        Rate Our <span>Service</span>
+    </h1>
+
+    <div class="stars-container">
+
+        <span onclick="rateWebsite(1)">★</span>
+        <span onclick="rateWebsite(2)">★</span>
+        <span onclick="rateWebsite(3)">★</span>
+        <span onclick="rateWebsite(4)">★</span>
+        <span onclick="rateWebsite(5)">★</span>
+
+    </div>
+
+    <p id="rating-message"></p>
+
+</section>
+    
+
+<script src="script.js"></script>
+
+</body>
+</html>
